@@ -1,0 +1,96 @@
+{
+  "samples": [
+    {
+      "sample_id": "eval_001",
+      "source_language": "id",
+      "target_language": "jv",
+      "dialect": "Ngoko",
+      "source_text": "Apa kabar?",
+      "reference_translation": "Piye kabare?",
+      "literal_meaning": "Bagaimana kabarnya?",
+      "context_note": "Sapaan akrab kepada teman sebaya.",
+      "source_reference": "SandiLokal Evaluation Set (DEMO)",
+      "license": "MIT",
+      "validation_status": "demo_pending_native_review"
+    },
+    {
+      "sample_id": "eval_002",
+      "source_language": "id",
+      "target_language": "jv",
+      "dialect": "Krama Inggil",
+      "source_text": "Apa kabar?",
+      "reference_translation": "Pripun kabaripun?",
+      "literal_meaning": "Bagaimana kabarnya (hormat)?",
+      "context_note": "Digunakan untuk menghormati orang lebih tua/dosen.",
+      "source_reference": "SandiLokal Evaluation Set (DEMO)",
+      "license": "MIT",
+      "validation_status": "demo_pending_native_review"
+    },
+    {
+      "sample_id": "eval_003",
+      "source_language": "id",
+      "target_language": "su",
+      "dialect": "Lemes",
+      "source_text": "Terima kasih",
+      "reference_translation": "Hatur nuhun",
+      "literal_meaning": "Menghaturkan terima kasih",
+      "context_note": "Ungkapan sopan standar bahasa Sunda.",
+      "source_reference": "SandiLokal Evaluation Set (DEMO)",
+      "license": "MIT",
+      "validation_status": "demo_pending_native_review"
+    },
+    {
+      "sample_id": "eval_004",
+      "source_language": "id",
+      "target_language": "ban",
+      "dialect": "Alus",
+      "source_text": "Terima kasih",
+      "reference_translation": "Suksma",
+      "literal_meaning": "Terima kasih",
+      "context_note": "Ungkapan sopan bahasa Bali.",
+      "source_reference": "SandiLokal Evaluation Set (DEMO)",
+      "license": "MIT",
+      "validation_status": "demo_pending_native_review"
+    },
+    {
+      "sample_id": "eval_005",
+      "source_language": "jv",
+      "target_language": "id",
+      "dialect": "Krama",
+      "source_text": "Nggih",
+      "reference_translation": "Iya",
+      "literal_meaning": "Iya (halus)",
+      "context_note": "Persetujuan halus; belum tentu persetujuan penuh.",
+      "source_reference": "SandiLokal Evaluation Set (DEMO)",
+      "license": "MIT",
+      "validation_status": "demo_pending_native_review"
+    },
+    {
+      "sample_id": "eval_006",
+      "source_language": "id",
+      "target_language": "min",
+      "dialect": "Umum",
+      "source_text": "Apa kabar?",
+      "reference_translation": "Baa kaba?",
+      "literal_meaning": "Bagaimana kabar?",
+      "context_note": "Sapaan hangat sehari-hari.",
+      "source_reference": "SandiLokal Evaluation Set (DEMO)",
+      "license": "MIT",
+      "validation_status": "demo_pending_native_review"
+    },
+    {
+      "sample_id": "eval_007",
+      "source_language": "id",
+      "target_language": "bug",
+      "dialect": "Bone",
+      "source_text": "Apa kabar?",
+      "reference_translation": "Aga kareba?",
+      "literal_meaning": "Apa berita/kabar?",
+      "context_note": "Sapaan hangat Bugis.",
+      "source_reference": "SandiLokal Evaluation Set (DEMO)",
+      "license": "MIT",
+      "validation_status": "demo_pending_native_review"
+    }
+  ],
+  "note": "Dataset evaluasi terpisah dari dataset referensi/training."
+}

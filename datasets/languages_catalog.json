@@ -1,0 +1,1876 @@
+{
+  "sources": [
+    {
+      "source_id": "src_peta_bahasa",
+      "name": "Peta Bahasa — Badan Pengembangan dan Pembinaan Bahasa (Kemendikdasmen RI)",
+      "url": "https://petabahasa.kemdikbud.go.id/",
+      "license": "Informasi Publik Pemerintah RI (rujukan metadata katalog)",
+      "notes": "Digunakan sebagai rujukan identifikasi nama bahasa, provinsi, dan sebaran geografis."
+    },
+    {
+      "source_id": "src_iso_639_3",
+      "name": "ISO 639-3 Code Tables (SIL International)",
+      "url": "https://iso639-3.sil.org/",
+      "license": "SIL ISO 639-3 Reference Metadata",
+      "notes": "Digunakan untuk kode bahasa standar tiga huruf internasional."
+    },
+    {
+      "source_id": "src_glottolog",
+      "name": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/",
+      "license": "CC BY 4.0",
+      "notes": "Digunakan untuk klasifikasi rumpun/keluarga bahasa dan pembedaan varietas."
+    },
+    {
+      "source_id": "src_sandilokal_demo",
+      "name": "SandiLokal Initial Seed & Demo Corpus",
+      "url": "https://github.com/Saloka-SandiLokal",
+      "license": "MIT (kode & contoh demo internal)",
+      "notes": "Contoh kosakata dan kalimat awal berstatus DEMO/seed; wajib divalidasi penutur asli sebelum produksi penuh."
+    }
+  ],
+  "languages": [
+    {
+      "id": "id",
+      "name": "Bahasa Indonesia",
+      "alt_names": [
+        "Indonesian",
+        "Bahasa Nasional"
+      ],
+      "iso_639_3": "ind",
+      "glottocode": "indo1316",
+      "family": "Austronesia > Melayo-Polinesia",
+      "region": "Nasional",
+      "provinces": [
+        "Seluruh Provinsi Indonesia"
+      ],
+      "writing_system": "Latin",
+      "support_status": "FULLY_SUPPORTED",
+      "native_validation_status": "verified_reference",
+      "tts_supported": true,
+      "tts_locale": "id-ID",
+      "stt_supported": true,
+      "stt_locale": "id-ID",
+      "is_popular": true,
+      "description": "Bahasa resmi dan bahasa persatuan Republik Indonesia yang berfungsi sebagai bahasa sumber, tujuan, sekaligus bahasa perantara (pivot) antar bahasa daerah.",
+      "cultural_note": "Dalam komunikasi sehari-hari terdapat ragam baku, semi-formal, dan percakapan santai yang dipengaruhi bahasa daerah setempat.",
+      "source_id": "src_iso_639_3",
+      "license": "Referensi Standar Terbuka",
+      "dialects": [
+        {
+          "id": "id_baku",
+          "name": "Bahasa Indonesia Baku",
+          "register": "Formal",
+          "area": "Nasional"
+        },
+        {
+          "id": "id_santai",
+          "name": "Bahasa Indonesia Percakapan",
+          "register": "Informal",
+          "area": "Perkotaan"
+        }
+      ]
+    },
+    {
+      "id": "jv",
+      "name": "Jawa",
+      "alt_names": [
+        "Basa Jawa",
+        "Javanese"
+      ],
+      "iso_639_3": "jav",
+      "glottocode": "java1254",
+      "family": "Austronesia > Melayo-Polinesia > Jawa",
+      "region": "Jawa",
+      "provinces": [
+        "Jawa Tengah",
+        "DI Yogyakarta",
+        "Jawa Timur",
+        "Banten (sebagian)",
+        "Lampung (transmigrasi)"
+      ],
+      "writing_system": "Latin, Aksara Jawa (Hanacaraka)",
+      "support_status": "BETA",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": true,
+      "description": "Bahasa daerah dengan jumlah penutur terbesar di Indonesia. Memiliki sistem tingkat tutur (unggah-ungguh) seperti Ngoko, Madya, dan Krama.",
+      "cultural_note": "Pemilihan tingkat tutur sangat penting karena menunjukkan rasa hormat, kedekatan, dan posisi sosial antara penutur dan lawan bicara.",
+      "source_id": "src_peta_bahasa",
+      "license": "CC BY 4.0 / Informasi Publik",
+      "dialects": [
+        {
+          "id": "jv_ngoko",
+          "name": "Ngoko (Standar/Akrab)",
+          "register": "Informal / Akrab",
+          "area": "Jawa Tengah, DIY, Jawa Timur"
+        },
+        {
+          "id": "jv_krama_madya",
+          "name": "Krama Madya (Sopan Menengah)",
+          "register": "Semi-formal",
+          "area": "Jawa Tengah, DIY, Jawa Timur"
+        },
+        {
+          "id": "jv_krama_inggil",
+          "name": "Krama Inggil (Halus)",
+          "register": "Sangat Formal / Hormat",
+          "area": "Jawa Tengah, DIY"
+        },
+        {
+          "id": "jv_surabaya",
+          "name": "Suroboyoan / Arekan",
+          "register": "Informal",
+          "area": "Surabaya, Sidoarjo, Malang"
+        },
+        {
+          "id": "jv_ngapak",
+          "name": "Banyumasan (Ngapak)",
+          "register": "Dialek Regional",
+          "area": "Banyumas, Purwokerto, Tegal"
+        },
+        {
+          "id": "jv_osing",
+          "name": "Osing (Varietas terkait)",
+          "register": "Dialek / Varietas",
+          "area": "Banyuwangi"
+        }
+      ]
+    },
+    {
+      "id": "su",
+      "name": "Sunda",
+      "alt_names": [
+        "Basa Sunda",
+        "Sundanese"
+      ],
+      "iso_639_3": "sun",
+      "glottocode": "sund1252",
+      "family": "Austronesia > Melayo-Polinesia > Sunda",
+      "region": "Jawa",
+      "provinces": [
+        "Jawa Barat",
+        "Banten",
+        "Jawa Tengah (bagian barat)"
+      ],
+      "writing_system": "Latin, Aksara Sunda",
+      "support_status": "BETA",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": true,
+      "description": "Bahasa daerah utama di Jawa Barat dan Banten yang mengenal undak-usuk basa (ragam lemes, loma, dan kasar).",
+      "cultural_note": "Sapaan halus seperti 'punten' dan 'mangga' mencerminkan nilai kesopanan dan kerendahan hati masyarakat Sunda.",
+      "source_id": "src_peta_bahasa",
+      "license": "CC BY 4.0 / Informasi Publik",
+      "dialects": [
+        {
+          "id": "su_loma",
+          "name": "Sunda Loma (Akrab)",
+          "register": "Informal / Akrab",
+          "area": "Jawa Barat"
+        },
+        {
+          "id": "su_lemes",
+          "name": "Sunda Lemes (Halus)",
+          "register": "Formal / Hormat",
+          "area": "Priangan, Bandung, Tasikmalaya"
+        },
+        {
+          "id": "su_banten",
+          "name": "Sunda Banten",
+          "register": "Dialek Regional",
+          "area": "Banten"
+        }
+      ]
+    },
+    {
+      "id": "mad",
+      "name": "Madura",
+      "alt_names": [
+        "Bhâsa Madhurâ",
+        "Madurese"
+      ],
+      "iso_639_3": "mad",
+      "glottocode": "madu1248",
+      "family": "Austronesia > Melayo-Polinesia > Madura",
+      "region": "Jawa",
+      "provinces": [
+        "Jawa Timur (Pulau Madura & Tapal Kuda)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "BETA",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": true,
+      "description": "Bahasa daerah yang dituturkan di Pulau Madura serta wilayah pesisir timur Jawa Timur seperti Pasuruan, Probolinggo, Situbondo, dan Bondowoso.",
+      "cultural_note": "Bahasa Madura mengenal tingkatan bahasa: Enja'-Iya (akrab), Engghi-Enten (menengah), dan Engghi-Bhunten (halus).",
+      "source_id": "src_peta_bahasa",
+      "license": "CC BY 4.0 / Informasi Publik",
+      "dialects": [
+        {
+          "id": "mad_enja_iya",
+          "name": "Enja'-Iya (Biasa)",
+          "register": "Informal",
+          "area": "Madura & Tapal Kuda"
+        },
+        {
+          "id": "mad_engghi_bhunten",
+          "name": "Engghi-Bhunten (Halus)",
+          "register": "Formal / Hormat",
+          "area": "Sumenep, Pamekasan"
+        },
+        {
+          "id": "mad_bangkalan",
+          "name": "Dialek Bangkalan",
+          "register": "Dialek Regional",
+          "area": "Bangkalan"
+        }
+      ]
+    },
+    {
+      "id": "bew",
+      "name": "Betawi",
+      "alt_names": [
+        "Melayu Betawi",
+        "Betawi Malay"
+      ],
+      "iso_639_3": "bew",
+      "glottocode": "beta1252",
+      "family": "Kreol berbasis Melayu",
+      "region": "Jawa",
+      "provinces": [
+        "DKI Jakarta",
+        "Banten (Tangerang)",
+        "Jawa Barat (Bekasi, Depok, Bogor)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "DICTIONARY_ONLY",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Varietas bahasa Melayu kreol yang berkembang di Jakarta dan sekitarnya, menyerap kosakata Jawa, Sunda, Hokkien, Arab, Portugis, dan Belanda.",
+      "cultural_note": "Berbeda dengan bahasa Indonesia baku, Betawi memiliki ciri vokal akhir 'e' (taling/pepet) pada ragam tengah dan 'a' pada ragam pinggiran.",
+      "source_id": "src_peta_bahasa",
+      "license": "CC BY 4.0 / Informasi Publik",
+      "dialects": [
+        {
+          "id": "bew_tengah",
+          "name": "Betawi Tengah (Kota)",
+          "register": "Informal",
+          "area": "Jakarta Pusat/Selatan"
+        },
+        {
+          "id": "bew_ora",
+          "name": "Betawi Ora (Pinggiran)",
+          "register": "Dialek Regional",
+          "area": "Bekasi, Depok, Tangerang"
+        }
+      ]
+    },
+    {
+      "id": "jav_banten",
+      "name": "Jawa Banten (Varietas Serang)",
+      "alt_names": [
+        "Jawa Serang",
+        "Jaseng"
+      ],
+      "iso_639_3": "jav",
+      "glottocode": "bant1285",
+      "family": "Austronesia > Melayo-Polinesia > Jawa",
+      "region": "Jawa",
+      "provinces": [
+        "Banten"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Varietas bahasa Jawa yang dituturkan di wilayah Serang dan Cilegon, Banten, dengan kekhasan kosakata dan intonasi tersendiri.",
+      "cultural_note": "Dikelompokkan terpisah agar tidak bercampur dengan Jawa standar Tengah/Timur.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "jaseng_std",
+          "name": "Jawa Serang",
+          "register": "Regional",
+          "area": "Serang, Cilegon"
+        }
+      ],
+      "notes": "ID dirapikan pada audit v2.1 menjadi jav_banten (varietas bahasa Jawa, ISO 639-3: jav)."
+    },
+    {
+      "id": "min",
+      "name": "Minangkabau",
+      "alt_names": [
+        "Baso Minang",
+        "Minang"
+      ],
+      "iso_639_3": "min",
+      "glottocode": "mina1268",
+      "family": "Austronesia > Melayo-Polinesia > Melayik",
+      "region": "Sumatra",
+      "provinces": [
+        "Sumatera Barat",
+        "Riau (sebagian)",
+        "Jambi (sebagian)",
+        "Sumatera Utara (sebagian)"
+      ],
+      "writing_system": "Latin, Jawi (historis)",
+      "support_status": "BETA",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": true,
+      "description": "Bahasa yang erat kaitannya dengan rumpun Melayik dan dituturkan luas oleh masyarakat Minangkabau di Sumatera Barat serta perantauan.",
+      "cultural_note": "Komunikasi adat Minangkabau mengenal pepatah-petitih dan gaya bertutur kiasan (Kato Nan Ampek).",
+      "source_id": "src_peta_bahasa",
+      "license": "CC BY 4.0 / Informasi Publik",
+      "dialects": [
+        {
+          "id": "min_padang",
+          "name": "Minang Umum / Padang",
+          "register": "Umum",
+          "area": "Padang & Pesisir"
+        },
+        {
+          "id": "min_agam",
+          "name": "Agam-Tanah Datar",
+          "register": "Dialek Regional",
+          "area": "Bukittinggi, Agam"
+        }
+      ]
+    },
+    {
+      "id": "ace",
+      "name": "Aceh",
+      "alt_names": [
+        "Basa Acèh",
+        "Acehnese"
+      ],
+      "iso_639_3": "ace",
+      "glottocode": "achi1257",
+      "family": "Austronesia > Melayo-Polinesia > Chamik",
+      "region": "Sumatra",
+      "provinces": [
+        "Aceh"
+      ],
+      "writing_system": "Latin, Jawi (Jawoe)",
+      "support_status": "DICTIONARY_ONLY",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa utama di pesisir Provinsi Aceh yang memiliki kekerabatan linguistik dengan rumpun Chamik.",
+      "cultural_note": "Memiliki tradisi lisan kuat seperti hikayat dan panton.",
+      "source_id": "src_peta_bahasa",
+      "license": "CC BY 4.0 / Informasi Publik",
+      "dialects": [
+        {
+          "id": "ace_banda",
+          "name": "Banda Aceh",
+          "register": "Umum",
+          "area": "Banda Aceh"
+        },
+        {
+          "id": "ace_pidie",
+          "name": "Pidie",
+          "register": "Dialek Regional",
+          "area": "Pidie"
+        }
+      ]
+    },
+    {
+      "id": "gay",
+      "name": "Gayo",
+      "alt_names": [
+        "Basa Gayo"
+      ],
+      "iso_639_3": "gay",
+      "glottocode": "gayo1245",
+      "family": "Austronesia > Melayo-Polinesia > Sumatra Utara",
+      "region": "Sumatra",
+      "provinces": [
+        "Aceh (Aceh Tengah, Bener Meriah, Gayo Lues)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa yang dituturkan masyarakat Gayo di dataran tinggi tengah Provinsi Aceh.",
+      "cultural_note": "Erat dengan tradisi seni tutur Didong.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "gay_lut",
+          "name": "Gayo Lut",
+          "register": "Regional",
+          "area": "Aceh Tengah"
+        }
+      ]
+    },
+    {
+      "id": "bbc",
+      "name": "Batak Toba",
+      "alt_names": [
+        "Hata Batak Toba"
+      ],
+      "iso_639_3": "bbc",
+      "glottocode": "bata1290",
+      "family": "Austronesia > Melayo-Polinesia > Batak",
+      "region": "Sumatra",
+      "provinces": [
+        "Sumatera Utara"
+      ],
+      "writing_system": "Latin, Surat Batak",
+      "support_status": "DICTIONARY_ONLY",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Salah satu bahasa Batak utama yang dituturkan di sekitar Danau Toba, Tapanuli Utara, Samosir, dan sekitarnya.",
+      "cultural_note": "Dipisahkan secara linguistik dari Batak Karo, Mandailing, Simalungun, dan Pakpak karena perbedaan kosakata dan tata bahasa.",
+      "source_id": "src_peta_bahasa",
+      "license": "CC BY 4.0 / Informasi Publik",
+      "dialects": [
+        {
+          "id": "bbc_std",
+          "name": "Batak Toba Umum",
+          "register": "Umum",
+          "area": "Samosir, Tapanuli Utara"
+        }
+      ]
+    },
+    {
+      "id": "btx",
+      "name": "Batak Karo",
+      "alt_names": [
+        "Cakap Karo",
+        "Karo"
+      ],
+      "iso_639_3": "btx",
+      "glottocode": "bata1287",
+      "family": "Austronesia > Melayo-Polinesia > Batak Utara",
+      "region": "Sumatra",
+      "provinces": [
+        "Sumatera Utara (Karo, Deli Serdang, Langkat)"
+      ],
+      "writing_system": "Latin, Surat Batak Karo",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa kelompok Batak Utara yang dituturkan oleh masyarakat Karo.",
+      "cultural_note": "Sapaan khas Karo adalah 'Mejuah-juah'.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "btx_std",
+          "name": "Karo Umum",
+          "register": "Umum",
+          "area": "Tanah Karo"
+        }
+      ]
+    },
+    {
+      "id": "btm",
+      "name": "Batak Mandailing",
+      "alt_names": [
+        "Hata Mandailing",
+        "Mandailing"
+      ],
+      "iso_639_3": "btm",
+      "glottocode": "bata1288",
+      "family": "Austronesia > Melayo-Polinesia > Batak Selatan",
+      "region": "Sumatra",
+      "provinces": [
+        "Sumatera Utara (Mandailing Natal, Tapanuli Selatan)"
+      ],
+      "writing_system": "Latin, Surat Batak Mandailing",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa kelompok Batak Selatan yang dituturkan di wilayah Mandailing Natal dan sekitarnya.",
+      "cultural_note": "Sapaan adat yang dikenal luas adalah 'Horas'.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "btm_std",
+          "name": "Mandailing",
+          "register": "Umum",
+          "area": "Mandailing Natal"
+        }
+      ]
+    },
+    {
+      "id": "bts",
+      "name": "Batak Simalungun",
+      "alt_names": [
+        "Sahap Simalungun"
+      ],
+      "iso_639_3": "bts",
+      "glottocode": "bata1289",
+      "family": "Austronesia > Melayo-Polinesia > Batak",
+      "region": "Sumatra",
+      "provinces": [
+        "Sumatera Utara (Simalungun, Pematangsiantar)"
+      ],
+      "writing_system": "Latin, Surat Batak Simalungun",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa masyarakat Simalungun di Sumatera Utara.",
+      "cultural_note": "Memiliki salam khas 'Horas' / 'Ahap'.",
+      "source_id": "src_iso_639_3",
+      "license": "Referensi Standar",
+      "dialects": [
+        {
+          "id": "bts_std",
+          "name": "Simalungun",
+          "register": "Umum",
+          "area": "Simalungun"
+        }
+      ]
+    },
+    {
+      "id": "zlm_riau",
+      "name": "Melayu Riau",
+      "alt_names": [
+        "Bahasa Melayu Riau"
+      ],
+      "iso_639_3": "zlm",
+      "glottocode": "mala1479",
+      "family": "Austronesia > Melayo-Polinesia > Melayik",
+      "region": "Sumatra",
+      "provinces": [
+        "Riau",
+        "Kepulauan Riau"
+      ],
+      "writing_system": "Latin, Arab-Melayu (Jawi)",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Salah satu varietas bahasa Melayu klasik dan modern yang berpengaruh besar pada pembentukan Bahasa Indonesia.",
+      "cultural_note": "Dipisahkan dari Melayu Palembang, Melayu Jambi, dan Melayu Ambon karena kekhasan kosakata dan fonologi.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "zlm_riau_std",
+          "name": "Melayu Riau Pesisir",
+          "register": "Umum",
+          "area": "Riau, Kepri"
+        }
+      ]
+    },
+    {
+      "id": "mui",
+      "name": "Melayu Palembang (Musi)",
+      "alt_names": [
+        "Baso Palembang",
+        "Musi"
+      ],
+      "iso_639_3": "mui",
+      "glottocode": "musi1242",
+      "family": "Austronesia > Melayo-Polinesia > Melayik",
+      "region": "Sumatra",
+      "provinces": [
+        "Sumatera Selatan"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Varietas Melayik yang dituturkan di Palembang dan daerah aliran Sungai Musi dengan ragam Sari-sari (akrab) dan Bebaso (halus).",
+      "cultural_note": "Banyak kata berakhiran -a berubah menjadi vokal 'o'.",
+      "source_id": "src_iso_639_3",
+      "license": "Referensi Standar",
+      "dialects": [
+        {
+          "id": "mui_sari",
+          "name": "Palembang Sari-sari",
+          "register": "Informal",
+          "area": "Palembang"
+        },
+        {
+          "id": "mui_bebaso",
+          "name": "Palembang Bebaso",
+          "register": "Formal",
+          "area": "Palembang"
+        }
+      ]
+    },
+    {
+      "id": "rej",
+      "name": "Rejang",
+      "alt_names": [
+        "Jang",
+        "Rejangese"
+      ],
+      "iso_639_3": "rej",
+      "glottocode": "reja1240",
+      "family": "Austronesia > Melayo-Polinesia",
+      "region": "Sumatra",
+      "provinces": [
+        "Bengkulu",
+        "Sumatera Selatan (sebagian)"
+      ],
+      "writing_system": "Latin, Aksara Kaganga",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa daerah utama suku Rejang di Provinsi Bengkulu yang memiliki aksara tradisional Kaganga.",
+      "cultural_note": "Memiliki keunikan fonologis yang menonjol dibanding bahasa sekitarnya.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "rej_musi",
+          "name": "Rejang Musi",
+          "register": "Regional",
+          "area": "Rejang Lebong"
+        }
+      ]
+    },
+    {
+      "id": "abl",
+      "name": "Lampung (Api & Nyo)",
+      "alt_names": [
+        "Bahasa Lampung"
+      ],
+      "iso_639_3": "abl",
+      "glottocode": "lamp1241",
+      "family": "Austronesia > Melayo-Polinesia > Lampungkik",
+      "region": "Sumatra",
+      "provinces": [
+        "Lampung",
+        "Sumatera Selatan (sebagian)"
+      ],
+      "writing_system": "Latin, Aksara Lampung (Had Lampung)",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa daerah di Provinsi Lampung yang terbagi ke dalam dua dialek besar: Api (A) dan Nyo (O).",
+      "cultural_note": "Masyarakat adat Lampung mengenal semboyan 'Sang Bumi Ruwa Jurai'.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "abl_api",
+          "name": "Dialek Api (A)",
+          "register": "Dialek Regional",
+          "area": "Lampung Barat, Pesisir Barat"
+        },
+        {
+          "id": "abl_nyo",
+          "name": "Dialek Nyo (O)",
+          "register": "Dialek Regional",
+          "area": "Lampung Tengah, Tulang Bawang"
+        }
+      ]
+    },
+    {
+      "id": "nia",
+      "name": "Nias",
+      "alt_names": [
+        "Li Niha"
+      ],
+      "iso_639_3": "nia",
+      "glottocode": "nias1242",
+      "family": "Austronesia > Melayo-Polinesia > Sumatra Barat Laut",
+      "region": "Sumatra",
+      "provinces": [
+        "Sumatera Utara (Kepulauan Nias)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa daerah yang dituturkan di Pulau Nias dan pulau-pulau sekitarnya.",
+      "cultural_note": "Sapaan khas masyarakat Nias adalah 'Ya'ahowu'.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "nia_utara",
+          "name": "Nias Utara",
+          "register": "Dialek Regional",
+          "area": "Gunungsitoli, Nias Utara"
+        }
+      ]
+    },
+    {
+      "id": "mwv",
+      "name": "Mentawai",
+      "alt_names": [
+        "Basa Mentawai"
+      ],
+      "iso_639_3": "mwv",
+      "glottocode": "ment1249",
+      "family": "Austronesia > Melayo-Polinesia > Sumatra Barat Laut",
+      "region": "Sumatra",
+      "provinces": [
+        "Sumatera Barat (Kepulauan Mentawai)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa yang dituturkan masyarakat asli Kepulauan Mentawai.",
+      "cultural_note": "Memiliki kekayaan tradisi lisan tentang ekologi dan adat Arat Sabulungan.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "mwv_siberut",
+          "name": "Siberut",
+          "register": "Dialek Regional",
+          "area": "Pulau Siberut"
+        }
+      ]
+    },
+    {
+      "id": "ban",
+      "name": "Bali",
+      "alt_names": [
+        "Basa Bali",
+        "Balinese"
+      ],
+      "iso_639_3": "ban",
+      "glottocode": "bali1278",
+      "family": "Austronesia > Melayo-Polinesia > Bali-Sasak-Sumbawa",
+      "region": "Bali dan Nusa Tenggara",
+      "provinces": [
+        "Bali",
+        "Nusa Tenggara Barat (Lombok bagian barat)"
+      ],
+      "writing_system": "Latin, Aksara Bali",
+      "support_status": "BETA",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": true,
+      "description": "Bahasa daerah utama di Pulau Bali yang mengenal tingkatan Sor-Singgih Basa (Kasar, Andap, Madia, Singgih/Alus).",
+      "cultural_note": "Sapaan 'Om Swastyastu' dan 'Suksma' lazim digunakan dalam konteks hormat dan sehari-hari.",
+      "source_id": "src_peta_bahasa",
+      "license": "CC BY 4.0 / Informasi Publik",
+      "dialects": [
+        {
+          "id": "ban_andap",
+          "name": "Basa Andap / Kepara",
+          "register": "Informal / Akrab",
+          "area": "Bali Dataran"
+        },
+        {
+          "id": "ban_alus",
+          "name": "Basa Alus",
+          "register": "Formal / Hormat",
+          "area": "Bali"
+        },
+        {
+          "id": "ban_aga",
+          "name": "Bali Aga",
+          "register": "Dialek Pegunungan",
+          "area": "Trunyan, Tenganan"
+        }
+      ]
+    },
+    {
+      "id": "sas",
+      "name": "Sasak",
+      "alt_names": [
+        "Base Sasak"
+      ],
+      "iso_639_3": "sas",
+      "glottocode": "sasa1249",
+      "family": "Austronesia > Melayo-Polinesia > Bali-Sasak-Sumbawa",
+      "region": "Bali dan Nusa Tenggara",
+      "provinces": [
+        "Nusa Tenggara Barat (Pulau Lombok)"
+      ],
+      "writing_system": "Latin, Aksara Sasak",
+      "support_status": "DICTIONARY_ONLY",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa daerah masyarakat Sasak di Pulau Lombok dengan beragam dialek (Ngeno-Ngene, Meno-Mene, Meriak-Meriku, Kuto-Kute, Ngeto-Ngete).",
+      "cultural_note": "Juga mengenal tingkat tutur Halus dan Jamaq.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "sas_ngeno",
+          "name": "Ngeno-Ngene",
+          "register": "Dialek Regional",
+          "area": "Lombok Tengah/Timur"
+        },
+        {
+          "id": "sas_meno",
+          "name": "Meno-Mene",
+          "register": "Dialek Regional",
+          "area": "Lombok Barat/Tengah"
+        }
+      ]
+    },
+    {
+      "id": "smw",
+      "name": "Sumbawa",
+      "alt_names": [
+        "Basa Samawa"
+      ],
+      "iso_639_3": "smw",
+      "glottocode": "sumb1241",
+      "family": "Austronesia > Melayo-Polinesia > Bali-Sasak-Sumbawa",
+      "region": "Bali dan Nusa Tenggara",
+      "provinces": [
+        "Nusa Tenggara Barat (Pulau Sumbawa bagian barat)"
+      ],
+      "writing_system": "Latin, Aksara Lontara/Sumbawa (historis)",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa yang dituturkan masyarakat Samawa di bagian barat Pulau Sumbawa.",
+      "cultural_note": "Kaya akan tradisi syair lisan Lawas.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "smw_besar",
+          "name": "Samawa Besar",
+          "register": "Umum",
+          "area": "Sumbawa Besar"
+        }
+      ]
+    },
+    {
+      "id": "bhp",
+      "name": "Bima (Mbojo)",
+      "alt_names": [
+        "Nggahi Mbojo"
+      ],
+      "iso_639_3": "bhp",
+      "glottocode": "bima1247",
+      "family": "Austronesia > Melayo-Polinesia > Bima-Sumba",
+      "region": "Bali dan Nusa Tenggara",
+      "provinces": [
+        "Nusa Tenggara Barat (Bima, Dompu)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa yang dituturkan di wilayah timur Pulau Sumbawa (Bima dan Dompu).",
+      "cultural_note": "Berbeda rumpun dengan bahasa Sumbawa (Samawa).",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "bhp_std",
+          "name": "Bima Umum",
+          "register": "Umum",
+          "area": "Kota & Kab. Bima"
+        }
+      ]
+    },
+    {
+      "id": "mqy",
+      "name": "Manggarai",
+      "alt_names": [
+        "Tombo Manggarai"
+      ],
+      "iso_639_3": "mqy",
+      "glottocode": "mang1406",
+      "family": "Austronesia > Melayo-Polinesia > Bima-Sumba",
+      "region": "Bali dan Nusa Tenggara",
+      "provinces": [
+        "Nusa Tenggara Timur (Flores bagian barat)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa masyarakat Manggarai di bagian barat Pulau Flores.",
+      "cultural_note": "Memiliki tradisi lisan adat dalam upacara Penti dan Caci.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "mqy_std",
+          "name": "Manggarai Tengah",
+          "register": "Umum",
+          "area": "Ruteng"
+        }
+      ]
+    },
+    {
+      "id": "nxg",
+      "name": "Ngada",
+      "alt_names": [
+        "Ngadha"
+      ],
+      "iso_639_3": "nxg",
+      "glottocode": "ngad1261",
+      "family": "Austronesia > Melayo-Polinesia > Bima-Sumba",
+      "region": "Bali dan Nusa Tenggara",
+      "provinces": [
+        "Nusa Tenggara Timur (Flores bagian tengah)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa daerah di Kabupaten Ngada, Pulau Flores.",
+      "cultural_note": "Terkait erat dengan pelestarian adat kampung tradisional Bena dan sekitarnya.",
+      "source_id": "src_iso_639_3",
+      "license": "Referensi Standar",
+      "dialects": [
+        {
+          "id": "nxg_std",
+          "name": "Ngada",
+          "register": "Umum",
+          "area": "Bajawa"
+        }
+      ]
+    },
+    {
+      "id": "tet",
+      "name": "Tetun",
+      "alt_names": [
+        "Tetum"
+      ],
+      "iso_639_3": "tet",
+      "glottocode": "tetu1245",
+      "family": "Austronesia > Melayo-Polinesia > Timor-Babar",
+      "region": "Bali dan Nusa Tenggara",
+      "provinces": [
+        "Nusa Tenggara Timur (Belu, Malaka)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa daerah yang dituturkan di wilayah perbatasan Timor bagian barat (NTT).",
+      "cultural_note": "Memiliki dialek Tetun Terik di wilayah adat Belu dan Malaka.",
+      "source_id": "src_iso_639_3",
+      "license": "Referensi Standar",
+      "dialects": [
+        {
+          "id": "tet_terik",
+          "name": "Tetun Terik",
+          "register": "Tradisional",
+          "area": "Belu, Malaka"
+        }
+      ]
+    },
+    {
+      "id": "bjn",
+      "name": "Banjar",
+      "alt_names": [
+        "Basa Banjar",
+        "Banjarese"
+      ],
+      "iso_639_3": "bjn",
+      "glottocode": "banj1239",
+      "family": "Austronesia > Melayo-Polinesia > Melayik",
+      "region": "Kalimantan",
+      "provinces": [
+        "Kalimantan Selatan",
+        "Kalimantan Tengah (sebagian)",
+        "Kalimantan Timur (sebagian)"
+      ],
+      "writing_system": "Latin, Arab-Melayu (historis)",
+      "support_status": "BETA",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": true,
+      "description": "Bahasa pergaulan utama di Kalimantan Selatan dan sebagian wilayah Kalimantan Tengah serta Timur.",
+      "cultural_note": "Dialek besarnya terbagi menjadi Banjar Kuala dan Banjar Hulu.",
+      "source_id": "src_peta_bahasa",
+      "license": "CC BY 4.0 / Informasi Publik",
+      "dialects": [
+        {
+          "id": "bjn_kuala",
+          "name": "Banjar Kuala",
+          "register": "Umum",
+          "area": "Banjarmasin, Banjarbaru"
+        },
+        {
+          "id": "bjn_hulu",
+          "name": "Banjar Hulu",
+          "register": "Dialek Regional",
+          "area": "Hulu Sungai"
+        }
+      ]
+    },
+    {
+      "id": "nij",
+      "name": "Dayak Ngaju",
+      "alt_names": [
+        "Ngaju",
+        "Biadju"
+      ],
+      "iso_639_3": "nij",
+      "glottocode": "ngaj1237",
+      "family": "Austronesia > Melayo-Polinesia > Barito Raya",
+      "region": "Kalimantan",
+      "provinces": [
+        "Kalimantan Tengah"
+      ],
+      "writing_system": "Latin",
+      "support_status": "DICTIONARY_ONLY",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Salah satu bahasa Dayak utama di Kalimantan Tengah. TIDAK digabung dengan bahasa Dayak lain karena perbedaan linguistik.",
+      "cultural_note": "Berfungsi sebagai salah satu bahasa pergaulan di aliran Sungai Kapuas, Kahayan, dan Katingan.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "nij_kapuas",
+          "name": "Kapuas/Kahayan",
+          "register": "Umum",
+          "area": "Palangka Raya"
+        }
+      ]
+    },
+    {
+      "id": "iba",
+      "name": "Dayak Iban",
+      "alt_names": [
+        "Jaku Iban",
+        "Iban"
+      ],
+      "iso_639_3": "iba",
+      "glottocode": "iban1264",
+      "family": "Austronesia > Melayo-Polinesia > Melayik (Ibanik)",
+      "region": "Kalimantan",
+      "provinces": [
+        "Kalimantan Barat (Kapuas Hulu, Sintang, Sekadau)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa kelompok Ibanik di Kalimantan Barat yang berbeda secara linguistik dari Dayak Ngaju atau Ma'anyan.",
+      "cultural_note": "Dituturkan juga lintas batas di Sarawak.",
+      "source_id": "src_iso_639_3",
+      "license": "Referensi Standar",
+      "dialects": [
+        {
+          "id": "iba_std",
+          "name": "Iban Kalbar",
+          "register": "Umum",
+          "area": "Kapuas Hulu"
+        }
+      ]
+    },
+    {
+      "id": "mhy",
+      "name": "Dayak Ma'anyan",
+      "alt_names": [
+        "Ma'anyan"
+      ],
+      "iso_639_3": "mhy",
+      "glottocode": "maan1238",
+      "family": "Austronesia > Melayo-Polinesia > Barito Timur",
+      "region": "Kalimantan",
+      "provinces": [
+        "Kalimantan Tengah (Barito Timur, Barito Selatan)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa Barito Timur yang memiliki kekerabatan historis dekat dengan bahasa Malagasi di Madagaskar.",
+      "cultural_note": "Bukti penting sejarah migrasi maritim Austronesia.",
+      "source_id": "src_glottolog",
+      "license": "CC BY 4.0",
+      "dialects": [
+        {
+          "id": "mhy_std",
+          "name": "Ma'anyan",
+          "register": "Umum",
+          "area": "Tamiang Layang"
+        }
+      ]
+    },
+    {
+      "id": "xay",
+      "name": "Dayak Kayan (Kayan Mahakam)",
+      "alt_names": [
+        "Bahau / Kayan"
+      ],
+      "iso_639_3": "xay",
+      "glottocode": "kaya1324",
+      "family": "Austronesia > Melayo-Polinesia > Kayan-Murik",
+      "region": "Kalimantan",
+      "provinces": [
+        "Kalimantan Timur",
+        "Kalimantan Utara"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Kelompok bahasa Kayan yang dituturkan di pedalaman Kalimantan Timur dan Utara.",
+      "cultural_note": "Memerlukan pencatatan dialek sungai secara terpisah saat pengumpulan dataset.",
+      "source_id": "src_glottolog",
+      "license": "CC BY 4.0",
+      "dialects": [
+        {
+          "id": "kayan_mahakam",
+          "name": "Kayan Mahakam",
+          "register": "Regional",
+          "area": "Mahakam Ulu"
+        }
+      ],
+      "notes": "Dikoreksi pada audit v2.1: kode ISO 639-3 Kayan Mahakam adalah xay (Glottolog: kaya1324)."
+    },
+    {
+      "id": "knx",
+      "name": "Dayak Kendayan (Kanayatn)",
+      "alt_names": [
+        "Kanayatn",
+        "Ahe"
+      ],
+      "iso_639_3": "knx",
+      "glottocode": "kend1254",
+      "family": "Austronesia > Melayo-Polinesia > Melayik",
+      "region": "Kalimantan",
+      "provinces": [
+        "Kalimantan Barat (Landak, Bengkayang, Mempawah)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa yang dituturkan masyarakat Dayak Kanayatn di Kalimantan Barat.",
+      "cultural_note": "Sapaan khas adalah 'Adil Ka' Talino, Bacuramin Ka' Saruga, Basengat Ka' Jubata'.",
+      "source_id": "src_iso_639_3",
+      "license": "Referensi Standar",
+      "dialects": [
+        {
+          "id": "knx_ahe",
+          "name": "Ahe",
+          "register": "Dialek Regional",
+          "area": "Landak"
+        }
+      ]
+    },
+    {
+      "id": "bug",
+      "name": "Bugis",
+      "alt_names": [
+        "Basa Ugi",
+        "Buginese"
+      ],
+      "iso_639_3": "bug",
+      "glottocode": "bugi1244",
+      "family": "Austronesia > Melayo-Polinesia > Sulawesi Selatan",
+      "region": "Sulawesi",
+      "provinces": [
+        "Sulawesi Selatan",
+        "Sulawesi Tenggara (sebagian)",
+        "Sulawesi Tengah (sebagian)"
+      ],
+      "writing_system": "Latin, Aksara Lontara",
+      "support_status": "BETA",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": true,
+      "description": "Bahasa daerah utama suku Bugis di Sulawesi Selatan dengan tradisi sastra klasik tertulis Lontara (I La Galigo).",
+      "cultural_note": "Menjunjung tinggi nilai Siri' na Pacce dalam tata krama berbahasa.",
+      "source_id": "src_peta_bahasa",
+      "license": "CC BY 4.0 / Informasi Publik",
+      "dialects": [
+        {
+          "id": "bug_bone",
+          "name": "Bugis Bone",
+          "register": "Umum",
+          "area": "Bone"
+        },
+        {
+          "id": "bug_wajo",
+          "name": "Bugis Wajo",
+          "register": "Dialek Regional",
+          "area": "Wajo"
+        },
+        {
+          "id": "bug_sidrap",
+          "name": "Bugis Sidrap",
+          "register": "Dialek Regional",
+          "area": "Sidenreng Rappang"
+        }
+      ]
+    },
+    {
+      "id": "mak",
+      "name": "Makassar",
+      "alt_names": [
+        "Basa Mangkasara'",
+        "Makassarese"
+      ],
+      "iso_639_3": "mak",
+      "glottocode": "maka1311",
+      "family": "Austronesia > Melayo-Polinesia > Sulawesi Selatan",
+      "region": "Sulawesi",
+      "provinces": [
+        "Sulawesi Selatan (Makassar, Gowa, Takalar, Jeneponto, Bantaeng)"
+      ],
+      "writing_system": "Latin, Aksara Lontara",
+      "support_status": "DICTIONARY_ONLY",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": true,
+      "description": "Bahasa masyarakat Makassar yang berbeda dari bahasa Bugis maupun Melayu Makassar.",
+      "cultural_note": "Mengenal ungkapan halus dan adat sopan santun lokal.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "mak_lino",
+          "name": "Lakiung (Standar)",
+          "register": "Umum",
+          "area": "Gowa, Makassar"
+        }
+      ]
+    },
+    {
+      "id": "sda",
+      "name": "Toraja (Sa'dan)",
+      "alt_names": [
+        "Basa Toraya"
+      ],
+      "iso_639_3": "sda",
+      "glottocode": "tora1261",
+      "family": "Austronesia > Melayo-Polinesia > Sulawesi Selatan",
+      "region": "Sulawesi",
+      "provinces": [
+        "Sulawesi Selatan (Tana Toraja, Toraja Utara)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa masyarakat Toraja di dataran tinggi utara Sulawesi Selatan.",
+      "cultural_note": "Kaya akan sastra lisan dalam upacara adat Rambu Solo' dan Rambu Tuka'.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "sda_makale",
+          "name": "Makale-Rantepao",
+          "register": "Umum",
+          "area": "Tana Toraja, Toraja Utara"
+        }
+      ]
+    },
+    {
+      "id": "mdr",
+      "name": "Mandar",
+      "alt_names": [
+        "Basa Mandar"
+      ],
+      "iso_639_3": "mdr",
+      "glottocode": "mand1442",
+      "family": "Austronesia > Melayo-Polinesia > Sulawesi Selatan",
+      "region": "Sulawesi",
+      "provinces": [
+        "Sulawesi Barat"
+      ],
+      "writing_system": "Latin, Lontara Mandar (historis)",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa daerah utama di Provinsi Sulawesi Barat.",
+      "cultural_note": "Erat dengan budaya bahari perahu Sandeq dan tradisi pantun Kalindaqdaq.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "mdr_balanipa",
+          "name": "Balanipa",
+          "register": "Umum",
+          "area": "Polewali Mandar"
+        }
+      ]
+    },
+    {
+      "id": "gor",
+      "name": "Gorontalo",
+      "alt_names": [
+        "Bahasa Hulontalo"
+      ],
+      "iso_639_3": "gor",
+      "glottocode": "goro1257",
+      "family": "Austronesia > Melayo-Polinesia > Gorontalo-Mongondow",
+      "region": "Sulawesi",
+      "provinces": [
+        "Gorontalo"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa daerah utama di Provinsi Gorontalo.",
+      "cultural_note": "Memiliki tradisi puisi lisan dan adat 'Adati Hula-Hulaa to Saraa'.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "gor_std",
+          "name": "Gorontalo Umum",
+          "register": "Umum",
+          "area": "Kota Gorontalo"
+        }
+      ]
+    },
+    {
+      "id": "tnt",
+      "name": "Minahasa (Tontemboan)",
+      "alt_names": [
+        "Tontemboan",
+        "Tompakewa"
+      ],
+      "iso_639_3": "tnt",
+      "glottocode": "tont1239",
+      "family": "Austronesia > Melayo-Polinesia > Filipina (Minahasa)",
+      "region": "Sulawesi",
+      "provinces": [
+        "Sulawesi Utara (Minahasa Selatan, Minahasa)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Salah satu bahasa rumpun Minahasa asli (terpisah dari Melayu Manado). Rumpun Minahasa juga mencakup Tombulu, Tondano, Tonsea, dan Tonsawang.",
+      "cultural_note": "Perlu dicatat per sub-bahasa agar tidak mencampuradukkan Tontemboan dengan Tombulu atau Melayu Manado.",
+      "source_id": "src_glottolog",
+      "license": "CC BY 4.0",
+      "dialects": [
+        {
+          "id": "tnt_std",
+          "name": "Tontemboan",
+          "register": "Umum",
+          "area": "Minahasa Selatan"
+        }
+      ],
+      "notes": "Dikoreksi pada audit v2.1: ID diselaraskan dengan ISO 639-3 tnt (Glottolog: tont1239)."
+    },
+    {
+      "id": "xmm",
+      "name": "Melayu Manado",
+      "alt_names": [
+        "Bahasa Manado"
+      ],
+      "iso_639_3": "xmm",
+      "glottocode": "mana1295",
+      "family": "Kreol berbasis Melayu",
+      "region": "Sulawesi",
+      "provinces": [
+        "Sulawesi Utara"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa pergaulan (lingua franca) di Sulawesi Utara yang berbeda dari bahasa-bahasa asli Minahasa.",
+      "cultural_note": "Memiliki pengaruh kosakata Portugis, Belanda, dan bahasa Minahasa.",
+      "source_id": "src_iso_639_3",
+      "license": "Referensi Standar",
+      "dialects": [
+        {
+          "id": "xmm_std",
+          "name": "Manado Kota",
+          "register": "Umum",
+          "area": "Manado"
+        }
+      ]
+    },
+    {
+      "id": "abs",
+      "name": "Melayu Ambon",
+      "alt_names": [
+        "Ambonese Malay"
+      ],
+      "iso_639_3": "abs",
+      "glottocode": "ambo1250",
+      "family": "Kreol berbasis Melayu",
+      "region": "Maluku",
+      "provinces": [
+        "Maluku"
+      ],
+      "writing_system": "Latin",
+      "support_status": "DICTIONARY_ONLY",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa pergaulan utama di Pulau Ambon dan Maluku bagian tengah.",
+      "cultural_note": "Memiliki banyak kata pinjaman dari bahasa lokal Maluku (tana), Portugis, dan Belanda.",
+      "source_id": "src_peta_bahasa",
+      "license": "Informasi Publik",
+      "dialects": [
+        {
+          "id": "abs_std",
+          "name": "Ambon Kota",
+          "register": "Umum",
+          "area": "Ambon"
+        }
+      ]
+    },
+    {
+      "id": "tft",
+      "name": "Ternate",
+      "alt_names": [
+        "Bahasa Ternate"
+      ],
+      "iso_639_3": "tft",
+      "glottocode": "tern1247",
+      "family": "Halmahera Utara (Non-Austronesia)",
+      "region": "Maluku",
+      "provinces": [
+        "Maluku Utara"
+      ],
+      "writing_system": "Latin, Jawi (historis)",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa Non-Austronesia yang historis menjadi bahasa kesultanan dan perdagangan di Maluku Utara.",
+      "cultural_note": "Berbeda struktur tata bahasa dengan bahasa Austronesia di sekitarnya.",
+      "source_id": "src_glottolog",
+      "license": "CC BY 4.0",
+      "dialects": [
+        {
+          "id": "tft_std",
+          "name": "Ternate",
+          "register": "Umum",
+          "area": "Pulau Ternate"
+        }
+      ]
+    },
+    {
+      "id": "tvo",
+      "name": "Tidore",
+      "alt_names": [
+        "Bahasa Tidore"
+      ],
+      "iso_639_3": "tvo",
+      "glottocode": "tido1248",
+      "family": "Halmahera Utara (Non-Austronesia)",
+      "region": "Maluku",
+      "provinces": [
+        "Maluku Utara"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa Non-Austronesia yang dituturkan di Pulau Tidore dan wilayah pesisir Halmahera terkait.",
+      "cultural_note": "Berkerabat dekat dengan bahasa Ternate namun memiliki perbedaan leksikal dan identitas sejarah.",
+      "source_id": "src_glottolog",
+      "license": "CC BY 4.0",
+      "dialects": [
+        {
+          "id": "tvo_std",
+          "name": "Tidore",
+          "register": "Umum",
+          "area": "Pulau Tidore"
+        }
+      ]
+    },
+    {
+      "id": "kei",
+      "name": "Kei",
+      "alt_names": [
+        "Veveu Evav"
+      ],
+      "iso_639_3": "kei",
+      "glottocode": "keii1239",
+      "family": "Austronesia > Melayo-Polinesia > Maluku Tenggara",
+      "region": "Maluku",
+      "provinces": [
+        "Maluku (Kepulauan Kei)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa asli masyarakat Kepulauan Kei (Evav) di Maluku Tenggara.",
+      "cultural_note": "Kental dengan falsafah adat 'Ain Ni Ain'.",
+      "source_id": "src_iso_639_3",
+      "license": "Referensi Standar",
+      "dialects": [
+        {
+          "id": "kei_std",
+          "name": "Kei Kecil/Besar",
+          "register": "Umum",
+          "area": "Tual, Maluku Tenggara"
+        }
+      ]
+    },
+    {
+      "id": "pmy",
+      "name": "Melayu Papua",
+      "alt_names": [
+        "Papuan Malay"
+      ],
+      "iso_639_3": "pmy",
+      "glottocode": "papu1250",
+      "family": "Kreol berbasis Melayu",
+      "region": "Papua",
+      "provinces": [
+        "Papua",
+        "Papua Barat",
+        "Papua Tengah",
+        "Papua Selatan",
+        "Papua Pegunungan",
+        "Papua Barat Daya"
+      ],
+      "writing_system": "Latin",
+      "support_status": "DICTIONARY_ONLY",
+      "native_validation_status": "needs_native_review",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa pergaulan lintas suku di Tanah Papua. TIDAK mewakili ratusan bahasa asli Papua yang masing-masing berbeda rumpun.",
+      "cultural_note": "Penting untuk membedakan Melayu Papua dari bahasa-bahasa ibu asli seperti Biak, Dani, Sentani, atau Mee.",
+      "source_id": "src_iso_639_3",
+      "license": "Referensi Standar",
+      "dialects": [
+        {
+          "id": "pmy_jayapura",
+          "name": "Melayu Papua (Jayapura)",
+          "register": "Umum",
+          "area": "Jayapura & pesisir utara"
+        }
+      ]
+    },
+    {
+      "id": "bhw",
+      "name": "Biak",
+      "alt_names": [
+        "Wos Biak"
+      ],
+      "iso_639_3": "bhw",
+      "glottocode": "biak1248",
+      "family": "Austronesia > Halmahera Selatan-Nugini Barat",
+      "region": "Papua",
+      "provinces": [
+        "Papua (Biak Numfor, Supiori, Raja Ampat sebagian)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa Austronesia utama di kawasan Teluk Cenderawasih dan sebagian Raja Ampat.",
+      "cultural_note": "Masyarakat Biak memiliki tradisi bahari dan nyanyian adat Wor.",
+      "source_id": "src_glottolog",
+      "license": "CC BY 4.0",
+      "dialects": [
+        {
+          "id": "bhw_std",
+          "name": "Biak",
+          "register": "Umum",
+          "area": "Biak Numfor"
+        }
+      ]
+    },
+    {
+      "id": "set",
+      "name": "Sentani",
+      "alt_names": [
+        "Buyaka"
+      ],
+      "iso_639_3": "set",
+      "glottocode": "sent1261",
+      "family": "Sentani (Non-Austronesia / Papua)",
+      "region": "Papua",
+      "provinces": [
+        "Papua (Jayapura, sekitar Danau Sentani)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa Papua Non-Austronesia yang dituturkan di sekitar Danau Sentani.",
+      "cultural_note": "Terbagi atas dialek Sentani Timur, Tengah, dan Barat.",
+      "source_id": "src_glottolog",
+      "license": "CC BY 4.0",
+      "dialects": [
+        {
+          "id": "set_timur",
+          "name": "Sentani Timur",
+          "register": "Dialek Regional",
+          "area": "Danau Sentani"
+        }
+      ]
+    },
+    {
+      "id": "dni",
+      "name": "Dani Lembah Baliem (Lower Grand Valley)",
+      "alt_names": [
+        "Hubula",
+        "Dani"
+      ],
+      "iso_639_3": "dni",
+      "glottocode": "lowe1403",
+      "family": "Trans-Nugini (Non-Austronesia / Papua)",
+      "region": "Papua",
+      "provinces": [
+        "Papua Pegunungan (Jayawijaya)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa rumpun Trans-Nugini di Lembah Baliem, Papua Pegunungan.",
+      "cultural_note": "Sapaan hormat dan hangat antar warga dikenal sebagai 'Nayak' / 'Wa'.",
+      "source_id": "src_glottolog",
+      "license": "CC BY 4.0",
+      "dialects": [
+        {
+          "id": "dni_std",
+          "name": "Dani Baliem Bawah",
+          "register": "Regional",
+          "area": "Wamena / Jayawijaya"
+        }
+      ]
+    },
+    {
+      "id": "ekg",
+      "name": "Mee (Ekari)",
+      "alt_names": [
+        "Ekagi",
+        "Kapauku"
+      ],
+      "iso_639_3": "ekg",
+      "glottocode": "ekar1243",
+      "family": "Trans-Nugini > Paniai Lakes",
+      "region": "Papua",
+      "provinces": [
+        "Papua Tengah (Paniai, Deiyai, Dogiyai)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "CATALOG_ONLY",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa dengan jumlah penutur besar di kawasan Danau Paniai, Papua Tengah.",
+      "cultural_note": "Memiliki dokumentasi linguistik yang membutuhkan validasi penutur asli untuk kamus digital.",
+      "source_id": "src_glottolog",
+      "license": "CC BY 4.0",
+      "dialects": [
+        {
+          "id": "ekg_std",
+          "name": "Mee Paniai",
+          "register": "Umum",
+          "area": "Paniai"
+        }
+      ]
+    },
+    {
+      "id": "cns",
+      "name": "Asmat (Pusat)",
+      "alt_names": [
+        "Asmat Central"
+      ],
+      "iso_639_3": "cns",
+      "glottocode": "cent2120",
+      "family": "Trans-Nugini > Asmat-Kamoro",
+      "region": "Papua",
+      "provinces": [
+        "Papua Selatan (Asmat)"
+      ],
+      "writing_system": "Latin",
+      "support_status": "NOT_AVAILABLE",
+      "native_validation_status": "unverified",
+      "tts_supported": false,
+      "tts_locale": null,
+      "stt_supported": false,
+      "stt_locale": null,
+      "is_popular": false,
+      "description": "Bahasa masyarakat Asmat di pesisir selatan Papua. Saat ini belum tersedia korpus digital yang memadai untuk penerjemahan otomatis.",
+      "cultural_note": "Dikenal mendunia melalui tradisi seni ukir kayu simbolik.",
+      "source_id": "src_iso_639_3",
+      "license": "Referensi Standar",
+      "dialects": [
+        {
+          "id": "cns_std",
+          "name": "Asmat Pusat",
+          "register": "Regional",
+          "area": "Agats"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "SandiLokal — Bahasa Nusantara",
+    "slug": "sandilokal-nusantara",
+    "version": "2.3.0",
+    "orientation": "portrait",
+    "scheme": "sandilokal",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#16324F",
+      "resizeMode": "contain",
+      "image": "./assets/splash-icon.png"
+    },
+    "android": {
+      "package": "id.sandilokal.nusantara",
+      "versionCode": 4,
+      "adaptiveIcon": {
+        "backgroundColor": "#16324F",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "id.sandilokal.nusantara",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "SandiLokal memerlukan izin mikrofon untuk merekam ucapan pada fitur input suara (saat ini hanya didukung untuk Bahasa Indonesia)."
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-av",
+        {
+          "microphonePermission": "SandiLokal memerlukan izin mikrofon untuk merekam ucapan pada fitur input suara (saat ini hanya didukung untuk Bahasa Indonesia)."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "tagline": "Satukan Nusantara Melalui Bahasa."
+    },
+    "icon": "./assets/icon.png"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "source_language": "id",
+    "target_language": "jv",
+    "dialect": "Krama Inggil",
+    "source_text": "Apa kabar?",
+    "translated_text": "Pripun kabaripun?",
+    "literal_meaning": "Bagaimana kabarnya?",
+    "context_note": "Digunakan kepada orang yang dihormati atau lebih tua.",
+    "source_reference": "DEMO — Wajib diganti sumber terverifikasi",
+    "license": "MIT",
+    "validation_status": "demo"
+  }
+]
