@@ -56,14 +56,14 @@ function extractDetail(payload, status) {
   return payload?.detail || payload?.message || `Permintaan gagal (${status}).`;
 }
 
-export async function apiRequest(path, options = {}) {
+export async function apiRequest(path, options = {}, base = API_BASE) {
   const deviceId = typeof window !== "undefined" ? getDeviceId() : "";
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
 
   let response;
   try {
-    response = await fetch(`${API_BASE}${path}`, {
+    response = await fetch(`${base}${path}`, {
       cache: "no-store",
       ...options,
       signal: controller.signal,
@@ -127,12 +127,14 @@ export const api = {
   getHistory: (params) => apiRequest(`/history${query({ limit: 50, ...params })}`),
   clearHistory: () => apiRequest("/history", { method: "DELETE" }),
 
-  getFavorites: (itemType) => apiRequest(`/favorites${query({ item_type: itemType })}`),
+  // Favorit disimpan di Prisma Postgres lewat route handler Next.js (/api/favorites).
+  getFavorites: (itemType) =>
+    apiRequest(`/favorites${query({ item_type: itemType })}`, {}, "/api"),
   addFavorite: (payload) =>
-    apiRequest("/favorites", { method: "POST", body: JSON.stringify(payload) }),
-  clearFavorites: () => apiRequest("/favorites", { method: "DELETE" }),
+    apiRequest("/favorites", { method: "POST", body: JSON.stringify(payload) }, "/api"),
+  clearFavorites: () => apiRequest("/favorites", { method: "DELETE" }, "/api"),
   deleteFavorite: (id) =>
-    apiRequest(`/favorites/${encodeURIComponent(id)}`, { method: "DELETE" }),
+    apiRequest(`/favorites/${encodeURIComponent(id)}`, { method: "DELETE" }, "/api"),
 
   submitTranslationFeedback: (payload) =>
     apiRequest("/translation-feedback", { method: "POST", body: JSON.stringify(payload) }),

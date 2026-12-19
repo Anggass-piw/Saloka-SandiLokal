@@ -1,6 +1,6 @@
-import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
+import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import NetInfo from '@react-native-community/netinfo';
-import { api } from '../services/api';
+import { ApiError, api } from '../services/api';
 import { localStorage } from '../services/storage';
 import { BUNDLED_DICTIONARY, BUNDLED_LANGUAGES } from '../data/bundledCatalog';
 import type { DictionaryEntry, FavoriteItem, HistoryItem, LanguageSummary } from '../types/api';
@@ -44,6 +44,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const [deviceId, setDeviceId] = useState<string>('');
   const [isOnline, setIsOnline] = useState<boolean>(true);
   const [syncStatus, setSyncStatus] = useState<'idle' | 'syncing' | 'synced' | 'offline'>('idle');
+  const syncingUserDataRef = useRef(false);
+  const wasOfflineRef = useRef(false);
 
   const [sourceLanguage, setSourceLangState] = useState<string>('id');
   const [targetLanguage, setTargetLangState] = useState<string>('jv');
@@ -86,6 +88,104 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     localStorage.saveSpeechRate(rate);
   }, []);
 
+  /**
+   * Sinkronkan riwayat & favorit dengan server untuk kode perangkat ini.
+   * Urutan: selesaikan operasi offline yang tertunda, kirim favorit lokal, lalu gabungkan data server.
+   */
+  const syncUserData = useCallback(async () => {
+    if (syncingUserDataRef.current) return;
+    syncingUserDataRef.current = true;
+    try {
+      const pending = await localStorage.getPendingSync();
+
+      // 1) Hapus favorit di server yang sempat gagal dihapus saat offline.
+      const remainingDeletes: string[] = [];
+      for (const id of pending.favoriteDeletes) {
+        try {
+          await api.deleteFavorite(id);
+        } catch (err) {
+          if (!(err instanceof ApiError && err.status === 404)) remainingDeletes.push(id);
+        }
+      }
+      if (remainingDeletes.length !== pending.favoriteDeletes.length) {
+        pending.favoriteDeletes = remainingDeletes;
+        await localStorage.savePendingSync(pending);
+      }
+
+      // 2) Selesaikan permintaan "hapus semua data" yang gagal saat offline.
+      if (pending.historyClear) {
+        try {
+          await api.clearHistory();
+          pending.historyClear = false;
+          await localStorage.savePendingSync(pending);
+        } catch {
+          // Coba lagi pada sinkronisasi berikutnya
+        }
+      }
+      if (pending.favoritesClear) {
+        try {
+          await api.clearFavorites();
+          pending.favoritesClear = false;
+          await localStorage.savePendingSync(pending);
+        } catch {
+          // Coba lagi pada sinkronisasi berikutnya
+        }
+      }
+
+      // 3) Kirim favorit yang dibuat saat offline (id lokal) ke server.
+      const cachedFavs = await localStorage.getFavorites();
+      const nextFavs = [...cachedFavs];
+      for (let i = 0; i < nextFavs.length; i += 1) {
+        const fav = nextFavs[i];
+        if (!fav.id.startsWith('local_')) continue;
+        try {
+          nextFavs[i] = await api.addFavorite({
+            item_type: fav.item_type,
+            reference_id: fav.reference_id,
+            source_language: fav.source_language,
+            target_language: fav.target_language,
+            dialect: fav.dialect,
+            source_text: fav.source_text,
+            translated_text: fav.translated_text,
+            note: fav.note,
+          });
+        } catch {
+          // Tetap lokal sampai koneksi stabil
+        }
+      }
+
+      // 4) Ambil data server lalu gabungkan dengan item lokal yang belum terkirim.
+      const [serverHistory, serverFavorites] = await Promise.all([
+        api.getHistory({ limit: 100 }),
+        api.getFavorites(),
+      ]);
+
+      const mergedHistory = [
+        ...serverHistory.items,
+        ...(await localStorage.getHistory()).filter((h) => h.id.startsWith('local_')),
+      ]
+        .filter((item, index, arr) => arr.findIndex((other) => other.id === item.id) === index)
+        .sort((a, b) => b.created_at.localeCompare(a.created_at))
+        .slice(0, 100);
+
+      const mergedFavorites = [
+        ...serverFavorites,
+        ...nextFavs.filter((f) => f.id.startsWith('local_')),
+      ]
+        .filter((item, index, arr) => arr.findIndex((other) => other.id === item.id) === index)
+        .sort((a, b) => b.created_at.localeCompare(a.created_at));
+
+      setHistory(mergedHistory);
+      setFavorites(mergedFavorites);
+      await Promise.all([
+        localStorage.saveHistory(mergedHistory),
+        localStorage.saveFavorites(mergedFavorites),
+      ]);
+    } finally {
+      syncingUserDataRef.current = false;
+    }
+  }, []);
+
   const refreshData = useCallback(async () => {
     setSyncStatus('syncing');
     try {
@@ -93,12 +193,13 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       setLanguages(langs);
       setDictionary(dict);
       await Promise.all([localStorage.saveCatalog(langs), localStorage.saveDictionary(dict)]);
+      await syncUserData();
       setSyncStatus('synced');
       setIsOnline(true);
     } catch {
       setSyncStatus('offline');
     }
-  }, []);
+  }, [syncUserData]);
 
   useEffect(() => {
     (async () => {
@@ -127,7 +228,13 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     const unsub = NetInfo.addEventListener((state) => {
       const online = Boolean(state.isConnected && state.isInternetReachable !== false);
       setIsOnline(online);
-      if (!online) setSyncStatus('offline');
+      if (!online) {
+        setSyncStatus('offline');
+        wasOfflineRef.current = true;
+      } else if (wasOfflineRef.current) {
+        wasOfflineRef.current = false;
+        refreshData();
+      }
     });
     return () => unsub();
   }, [refreshData]);
@@ -146,7 +253,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     try {
       await api.clearHistory();
     } catch {
-      // Tetap hapus riwayat lokal saat offline
+      // Offline: tandai agar riwayat di server ikut dihapus saat sinkronisasi berikutnya
+      const pending = await localStorage.getPendingSync();
+      pending.historyClear = true;
+      await localStorage.savePendingSync(pending);
     }
   }, []);
 
@@ -155,16 +265,21 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     setHistory([]);
     setFavorites([]);
     await Promise.all([localStorage.saveHistory([]), localStorage.saveFavorites([])]);
+    const pending = await localStorage.getPendingSync();
+    pending.favoriteDeletes = [];
     try {
       await api.clearHistory();
     } catch {
-      // Tetap lanjut menghapus favorit walau salah satu permintaan gagal
+      // Offline: selesaikan pada sinkronisasi berikutnya
+      pending.historyClear = true;
     }
     try {
       await api.clearFavorites();
     } catch {
-      // Offline: data lokal sudah terhapus
+      // Offline: selesaikan pada sinkronisasi berikutnya
+      pending.favoritesClear = true;
     }
+    await localStorage.savePendingSync(pending);
   }, []);
 
   const toggleFavorite = useCallback(
@@ -177,10 +292,19 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         const next = favorites.filter((f) => f.id !== existing.id);
         setFavorites(next);
         await localStorage.saveFavorites(next);
+        // Favorit ber-id lokal belum pernah ada di server.
+        if (existing.id.startsWith('local_')) return;
         try {
           await api.deleteFavorite(existing.id);
-        } catch {
-          // Offline friendly
+        } catch (err) {
+          // Selain 404 (sudah terhapus di server), catat agar dihapus saat sinkronisasi berikutnya.
+          if (!(err instanceof ApiError && err.status === 404)) {
+            const pending = await localStorage.getPendingSync();
+            if (!pending.favoriteDeletes.includes(existing.id)) {
+              pending.favoriteDeletes.push(existing.id);
+              await localStorage.savePendingSync(pending);
+            }
+          }
         }
         return;
       }
@@ -193,7 +317,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       try {
         created = await api.addFavorite(payload);
       } catch {
-        // Simpan secara lokal jika backend tidak terjangkau
+        // Simpan lokal dulu; sinkronisasi berikutnya mengirimnya ke server
       }
       const next = [created, ...favorites];
       setFavorites(next);

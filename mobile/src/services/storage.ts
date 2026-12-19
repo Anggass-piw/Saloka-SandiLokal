@@ -11,7 +11,15 @@ const KEYS = {
   recentLangs: '@sandilokal/recent_langs_v2',
   speechRate: '@sandilokal/speech_rate_v2',
   deviceId: '@sandilokal/device_id_v1',
+  pendingSync: '@sandilokal/pending_sync_v1',
 };
+
+/** Operasi server yang gagal saat offline dan harus diselesaikan pada sinkronisasi berikutnya. */
+export interface PendingSync {
+  favoriteDeletes: string[];
+  historyClear: boolean;
+  favoritesClear: boolean;
+}
 
 let cachedDeviceId: string | null = null;
 
@@ -74,4 +82,16 @@ export const localStorage = {
 
   getSpeechRate: () => readJson<number>(KEYS.speechRate, 0.9),
   saveSpeechRate: (rate: number) => writeJson(KEYS.speechRate, rate),
+
+  getPendingSync: async (): Promise<PendingSync> => {
+    const stored = await readJson<Partial<PendingSync>>(KEYS.pendingSync, {});
+    return {
+      favoriteDeletes: Array.isArray(stored.favoriteDeletes)
+        ? stored.favoriteDeletes.filter((id): id is string => typeof id === 'string')
+        : [],
+      historyClear: stored.historyClear === true,
+      favoritesClear: stored.favoritesClear === true,
+    };
+  },
+  savePendingSync: (pending: PendingSync) => writeJson(KEYS.pendingSync, pending),
 };

@@ -17,6 +17,16 @@ export { API_BASE_URL, IS_BACKEND_CONFIGURED };
 
 const REQUEST_TIMEOUT_MS = 15000;
 
+export class ApiError extends Error {
+  status: number;
+
+  constructor(message: string, status: number) {
+    super(message);
+    this.name = 'ApiError';
+    this.status = status;
+  }
+}
+
 export interface SttResponse {
   supported: boolean;
   language_id: string;
@@ -56,7 +66,7 @@ async function fetchJson<T>(path: string, options: RequestInit = {}): Promise<T>
       } catch {
         // biarkan pesan default
       }
-      throw new Error(detail);
+      throw new ApiError(detail, res.status);
     }
     return (await res.json()) as T;
   } catch (err: unknown) {
@@ -136,10 +146,11 @@ export const api = {
     return fetchJson<DictionaryEntry[]>(`/dictionary${query}`);
   },
 
-  getHistory: (params?: { q?: string; language_id?: string }) => {
+  getHistory: (params?: { q?: string; language_id?: string; limit?: number }) => {
     const qs = new URLSearchParams();
     if (params?.q) qs.set('q', params.q);
     if (params?.language_id) qs.set('language_id', params.language_id);
+    if (params?.limit) qs.set('limit', String(params.limit));
     const query = qs.toString() ? `?${qs.toString()}` : '';
     return fetchJson<{ items: HistoryItem[]; count: number }>(`/history${query}`);
   },

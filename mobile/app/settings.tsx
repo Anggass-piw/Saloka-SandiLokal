@@ -52,7 +52,7 @@ export default function SettingsScreen() {
               await clearAllServerData();
               Alert.alert(
                 'Selesai',
-                'Riwayat dan favorit sudah dihapus. Jika perangkat sedang offline, data di server akan tertinggal dan perlu dihapus lagi saat online.'
+                'Riwayat dan favorit sudah dihapus dari perangkat. Jika perangkat sedang offline, data di server akan dihapus otomatis saat aplikasi kembali online.'
               );
             } finally {
               setDeleting(false);

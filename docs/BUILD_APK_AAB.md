@@ -9,7 +9,7 @@
    npm install -g eas-cli
    eas login
    ```
-2. Masuk ke folder `mobile/` dan pastikan `EXPO_PUBLIC_API_URL` di `eas.json` mengarah ke URL backend HTTPS yang sudah aktif:
+2. Buka `mobile/eas.json`, lalu isi `EXPO_PUBLIC_API_URL` pada profil yang akan dipakai (`development`, `preview`, `production`) dengan URL backend HTTPS yang sudah aktif, contoh `https://api.domain-anda.id`. Nilai kosong membuat aplikasi berjalan dalam mode offline tanpa backend. Jangan memakai `localhost` atau `https://example.com`. Setelah itu masuk ke folder `mobile/` dan pasang dependensi:
    ```bash
    cd mobile
    npm install
